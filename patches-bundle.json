@@ -1,7 +1,7 @@
 {
-  "created_at": "",
-  "description": "",
-  "download_url": "",
+  "created_at": "2026-12-19T23:02:03",
+  "description": "## 1.0.0-dev.1 (2026-12-19)\n\n### ✨ New Features\n\n* Add Bing Tweaks patches for Microsoft Bing ([6a84af8](https://github.com/Ezorith/bing-tweaks/commit/6a84af884aac080d81574137fb7ae35fc7eff160))",
+  "download_url": "https://github.com/Ezorith/bing-tweaks/releases/download/v1.0.0-dev.1/patches-1.0.0-dev.1.mpp",
   "signature_download_url": "",
-  "version": ""
+  "version": "1.0.0-dev.1"
 }

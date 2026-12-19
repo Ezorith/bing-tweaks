@@ -10,17 +10,16 @@ plugins {
     alias(libs.plugins.animalsniffer)
 }
 
-group = "app.template"
+group = "app.bingtweaks"
 
 patches {
-    // TODO: Update this section with your project details.
     about {
-        name = "UserXYZ Patches"
-        description = "Patches for apps I like"
-        source = "git@github.com:UserXYZ/morphe-patches.git"
-        author = "Awesome dev"
-        contact = "na"
-        website = "na"
+        name = "Bing Tweaks"
+        description = "Patches for the Microsoft Bing app"
+        source = "git@github.com:Ezorith/bing-tweaks.git"
+        author = "Ezorith"
+        contact = "https://github.com/Ezorith/bing-tweaks/issues"
+        website = "https://github.com/Ezorith/bing-tweaks"
         license = "GPLv3"
     }
 }
@@ -43,8 +42,31 @@ animalsniffer {
     sourceSets = emptyList()
 }
 
+// Local-only check that applies the patches to a real APK. Not bundled into the .mpp.
+val verify: SourceSet = sourceSets.create("verify") {
+    compileClasspath += sourceSets["main"].output + sourceSets["main"].compileClasspath
+    runtimeClasspath += output + compileClasspath + sourceSets["main"].runtimeClasspath
+}
+
+dependencies {
+    "verifyImplementation"("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.10.2")
+}
+
 tasks {
     val patchesFile = jar.flatMap { it.archiveFile }
+
+    register<JavaExec>("verifyPatch") {
+        description = "Applies the patches to -Papk=<apk> and writes -Pout=<apk>."
+        classpath = verify.runtimeClasspath
+        mainClass.set("verify.VerifyPatchKt")
+        maxHeapSize = "6g"
+        argumentProviders.add(CommandLineArgumentProvider {
+            listOf(
+                providers.gradleProperty("apk").get(),
+                providers.gradleProperty("out").get(),
+            )
+        })
+    }
 
     register<JavaExec>("generatePatchesList") {
         description = "Build patch with patch list"

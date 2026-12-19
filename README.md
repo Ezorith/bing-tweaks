@@ -23,16 +23,11 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
+> **[v1.0.0-dev.1](https://github.com/Ezorith/bing-tweaks/releases/tag/v1.0.0-dev.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**2 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
-<!-- Do not modify this section by hand. The patch list is generated when release.yml creates a new release.
-
-     This section shows one row for each app. The details of each patch are in PATCHES.md,
-     which is generated at the same time. -->
-
-#### A list of the patches will automatically be shown here after the first release is created.
-
-&nbsp;
-
+| # | App | Patches | Version | Package |
+|---|---|---|---|---|
+| 1 | [**Microsoft Bing**](PATCHES.md#microsoft-bing-commicrosoftbing) | 2 | `34.7.441217022` | [`com.microsoft.bing`](https://play.google.com/store/apps/details?id=com.microsoft.bing) |
 <!-- PATCHES_END -->
 
 ## 🧑‍💻 Development

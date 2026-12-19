@@ -10,16 +10,16 @@ plugins {
     alias(libs.plugins.animalsniffer)
 }
 
-group = "app.bingtweaks"
+group = "app.ezorith"
 
 patches {
     about {
-        name = "Bing Tweaks"
-        description = "Patches for the Microsoft Bing app"
-        source = "git@github.com:Ezorith/bing-tweaks.git"
+        name = "Ezorith's Patches"
+        description = "Patches for apps I use"
+        source = "git@github.com:Ezorith/ezorith-patches.git"
         author = "Ezorith"
-        contact = "https://github.com/Ezorith/bing-tweaks/issues"
-        website = "https://github.com/Ezorith/bing-tweaks"
+        contact = "https://github.com/Ezorith/ezorith-patches/issues"
+        website = "https://github.com/Ezorith/ezorith-patches"
         license = "GPLv3"
     }
 }

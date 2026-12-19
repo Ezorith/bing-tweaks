@@ -1,4 +1,4 @@
-package app.bingtweaks.patches.bing.wallpaper
+package app.ezorith.patches.bing.wallpaper
 
 import app.morphe.patcher.Fingerprint
 import app.morphe.patcher.literal

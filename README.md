@@ -1,33 +1,36 @@
-# 🧩 Bing Tweaks
+# 🧩 Ezorith's Patches
 
-Patches for the Microsoft Bing app (`com.microsoft.bing`), for use with Morphe.
+Patches for apps I use, for use with Morphe.
 
 ## ❓ About
 
-Bing's daily live wallpaper stamps a Bing logo in the bottom-right corner and always shows the
-left side of the image. These patches fix both:
+### Microsoft Bing
 
-- **Remove wallpaper watermark**: the live wallpaper shows the image without the Bing logo.
-- **Center wallpaper**: the live wallpaper is centered horizontally instead of aligned to the left edge.
+Fixes for Bing's daily live wallpaper:
 
-After patching, set Bing as your live wallpaper again so it downloads a fresh, unmarked image.
+- **Remove wallpaper watermark**: shows the image without the Bing logo in the bottom-right corner.
+- **Center wallpaper**: centers the image horizontally instead of aligning it to the left edge.
+- **Always show today's image**: shows Bing's image of the day, instead of cycling back through
+  the past week's images.
+
+After patching, set Bing as your live wallpaper again so it downloads a fresh image.
 
 ### How to use these patches
 
-Click the button below, or manually add this repo url to Morphe Manager: https://github.com/Ezorith/bing-tweaks
+Click the button below, or manually add this repo url to Morphe Manager: https://github.com/Ezorith/ezorith-patches
 
-<a href="https://morphe.software/add-source?github=Ezorith/bing-tweaks">
+<a href="https://morphe.software/add-source?github=Ezorith/ezorith-patches">
   <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="48">
 </a>
 
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.0.0](https://github.com/Ezorith/bing-tweaks/releases/tag/v1.0.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**2 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.1.0-dev.1](https://github.com/Ezorith/ezorith-patches/releases/tag/v1.1.0-dev.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**3 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
-| 1 | [**Microsoft Bing**](PATCHES.md#microsoft-bing-commicrosoftbing) | 2 | `34.7.441217022` | [`com.microsoft.bing`](https://play.google.com/store/apps/details?id=com.microsoft.bing) |
+| 1 | [**Microsoft Bing**](PATCHES.md#microsoft-bing-commicrosoftbing) | 3 | `34.7.441217022` | [`com.microsoft.bing`](https://play.google.com/store/apps/details?id=com.microsoft.bing) |
 <!-- PATCHES_END -->
 
 ## 🧑‍💻 Development
@@ -47,7 +50,7 @@ It is a local check and is not part of the patches file.
 ./gradlew :patches:verifyPatch -Papk=path/to/base.apk -Pout=path/to/patched.apk
 ```
 
-Use it after a Bing update to confirm the fingerprints still match.
+Use it after an app update to confirm the fingerprints still match.
 
 ### 🛠️ Building locally
 
@@ -60,6 +63,6 @@ See the [Morphe documentation](https://github.com/MorpheApp/morphe-documentation
 
 ## 📜 License
 
-Bing Tweaks are licensed under the [GNU General Public License v3.0](LICENSE).
-Bing Tweaks is an independent project, compatible with Morphe, and is not made by or affiliated
-with the Morphe project or Microsoft.
+Ezorith's Patches are licensed under the [GNU General Public License v3.0](LICENSE).
+Ezorith's Patches is an independent project, compatible with Morphe. It is not made by or affiliated
+with the Morphe project or the makers of the patched apps.

@@ -2,8 +2,9 @@ package verify
 
 import app.morphe.patcher.Patcher
 import app.morphe.patcher.PatcherConfig
-import app.bingtweaks.patches.bing.wallpaper.centerWallpaperPatch
-import app.bingtweaks.patches.bing.wallpaper.removeWallpaperWatermarkPatch
+import app.ezorith.patches.bing.wallpaper.alwaysShowTodaysImagePatch
+import app.ezorith.patches.bing.wallpaper.centerWallpaperPatch
+import app.ezorith.patches.bing.wallpaper.removeWallpaperWatermarkPatch
 import kotlinx.coroutines.runBlocking
 import java.io.File
 import kotlin.system.exitProcess
@@ -21,7 +22,7 @@ fun main(args: Array<String>) {
 
     var failed = false
     Patcher(PatcherConfig(apk, work)).use { patcher ->
-        patcher += setOf(removeWallpaperWatermarkPatch, centerWallpaperPatch)
+        patcher += setOf(removeWallpaperWatermarkPatch, centerWallpaperPatch, alwaysShowTodaysImagePatch)
         runBlocking {
             patcher().collect { result ->
                 val error = result.exception

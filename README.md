@@ -1,7 +1,5 @@
 # 🧩 Ezorith's Patches
 
-Patches for apps I use, for use with Morphe.
-
 ## ❓ About
 
 ### Microsoft Bing

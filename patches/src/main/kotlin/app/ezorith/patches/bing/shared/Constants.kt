@@ -1,4 +1,4 @@
-package app.bingtweaks.patches.bing.shared
+package app.ezorith.patches.bing.shared
 
 import app.morphe.patcher.patch.ApkFileType
 import app.morphe.patcher.patch.AppTarget

@@ -1,4 +1,4 @@
-rootProject.name = "bing-tweaks"
+rootProject.name = "ezorith-patches"
 
 pluginManagement {
     repositories {

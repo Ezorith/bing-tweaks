@@ -1,6 +1,6 @@
-package app.bingtweaks.patches.bing.wallpaper
+package app.ezorith.patches.bing.wallpaper
 
-import app.bingtweaks.patches.bing.shared.Constants.COMPATIBILITY_BING
+import app.ezorith.patches.bing.shared.Constants.COMPATIBILITY_BING
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.patch.PatchException
 import app.morphe.patcher.patch.patch

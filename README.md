@@ -10,6 +10,8 @@ Fixes for Bing's daily live wallpaper:
 - **Center wallpaper**: centers the image horizontally instead of aligning it to the left edge.
 - **Always show today's image**: shows Bing's image of the day, instead of cycling back through
   the past week's images.
+- **Morphe Settings**: adds Morphe Settings to Bing's settings, under Advanced, with an on/off
+  switch for each of the patches above, so you can turn them off without patching again.
 
 After patching, set Bing as your live wallpaper again so it downloads a fresh image.
 
